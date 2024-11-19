@@ -2,7 +2,7 @@ Welcome to the DIO-exercicio-Github-fina- wiki!
 
 Aqui você aprenderá como fazer um pull request:
 
-ara fazer um pull request no GitHub, siga estes passos:
+Para fazer um pull request no GitHub, siga estes passos:
 
 Fork o repositório: Primeiro, faça uma cópia do repositório que você deseja contribuir, clicando no botão "Fork" no canto superior direito da página do repositório.
 
